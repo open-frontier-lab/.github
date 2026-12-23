@@ -8,3 +8,4 @@ The organization homepage README rendered on [github.com/open-frontier-lab](http
 
 - English: [`profile/README.md`](./profile/README.md)
 - 简体中文: [`profile/README_zh.md`](./profile/README_zh.md)
+- Brand assets: [`profile/assets/`](./profile/assets/)

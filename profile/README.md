@@ -1,15 +1,8 @@
 <div align="center">
 
-<!-- Optional: Replace with your light/dark mode logo or banner -->
-<!--
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
-  <img alt="Open Frontier Lab" src="assets/banner-light.png" width="100%">
-</picture>
--->
-
-# Open Frontier Lab
+<p>
+  <img src="./assets/open-frontier-lab-banner.jpeg" alt="Open Frontier Lab" width="560" />
+</p>
 
 **Exploring the boundaries of the unknown. Building the intelligence of the future.**
 
@@ -115,6 +108,19 @@ Open Frontier Lab is growing as a community-driven research collective. We welco
 - **GitHub**: [github.com/open-frontier-lab](https://github.com/open-frontier-lab)
 - **Email**: `contact@open-frontier-lab.org` *(replace with your real contact email)*
 - **Community / Discussions**: *Enable GitHub Discussions or add your Discord / Zulip / WeChat link here*
+
+---
+
+## Brand Assets
+
+Official visual assets are archived under [`profile/assets/`](./assets/) for papers, slides, blogs, and community use.
+
+| Preview | Asset | Usage |
+| :---: | :--- | :--- |
+| <img src="./assets/open-frontier-lab-icon.svg" alt="Open Frontier Lab Icon" width="40" /> | [`open-frontier-lab-icon.svg`](./assets/open-frontier-lab-icon.svg) | Transparent gradient icon (512×512 SVG) |
+| <img src="./assets/open-frontier-lab-avatar-white.svg" alt="Open Frontier Lab Avatar White" width="40" /> | [`open-frontier-lab-avatar-white.svg`](./assets/open-frontier-lab-avatar-white.svg) | Avatar with white background (512×512 SVG) |
+| <img src="./assets/open-frontier-lab-mono.svg" alt="Open Frontier Lab Mono" width="40" /> | [`open-frontier-lab-mono.svg`](./assets/open-frontier-lab-mono.svg) | Monochrome mark for light backgrounds / print (`#0F172A`, 512×512 SVG) |
+| <img src="./assets/open-frontier-lab-banner.jpeg" alt="Open Frontier Lab Banner" width="96" /> | [`open-frontier-lab-banner.jpeg`](./assets/open-frontier-lab-banner.jpeg) | Horizontal wordmark banner (2688×1512 JPEG) |
 
 ---
 

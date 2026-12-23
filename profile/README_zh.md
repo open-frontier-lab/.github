@@ -1,6 +1,8 @@
 <div align="center">
 
-# Open Frontier Lab
+<p>
+  <img src="./assets/open-frontier-lab-banner.jpeg" alt="Open Frontier Lab" width="560" />
+</p>
 
 **探索未知的边界，研究未来的 AI 技术与应用。**
 
@@ -93,6 +95,19 @@ Open Frontier Lab 正在以开放社区的方式持续成长，我们欢迎：
 - **GitHub**：[github.com/open-frontier-lab](https://github.com/open-frontier-lab)
 - **邮箱**：`contact@open-frontier-lab.org` *（请替换为实际邮箱）*
 - **交流社区**：*可开启 GitHub Discussions，或补充 Discord / 飞书群 / 微信群入口*
+
+---
+
+## 品牌视觉素材
+
+实验室官方视觉素材统一归档于 [`profile/assets/`](./assets/)，便于论文、幻灯片、博客与社区项目复用。
+
+| 预览 | 文件 | 说明 |
+| :---: | :--- | :--- |
+| <img src="./assets/open-frontier-lab-icon.svg" alt="Open Frontier Lab Icon" width="40" /> | [`open-frontier-lab-icon.svg`](./assets/open-frontier-lab-icon.svg) | 透明底渐变图标（512×512 SVG） |
+| <img src="./assets/open-frontier-lab-avatar-white.svg" alt="Open Frontier Lab Avatar White" width="40" /> | [`open-frontier-lab-avatar-white.svg`](./assets/open-frontier-lab-avatar-white.svg) | 白底渐变头像（512×512 SVG） |
+| <img src="./assets/open-frontier-lab-mono.svg" alt="Open Frontier Lab Mono" width="40" /> | [`open-frontier-lab-mono.svg`](./assets/open-frontier-lab-mono.svg) | 单色标识，适用于浅色背景 / 印刷（`#0F172A`，512×512 SVG） |
+| <img src="./assets/open-frontier-lab-banner.jpeg" alt="Open Frontier Lab Banner" width="96" /> | [`open-frontier-lab-banner.jpeg`](./assets/open-frontier-lab-banner.jpeg) | 横版 Logo Banner（2688×1512 JPEG） |
 
 ---
 
