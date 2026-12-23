@@ -9,6 +9,10 @@
 *An open-source academic research collective dedicated to next-generation AI foundations, real-time interaction, and autonomous systems.*
 
 <p>
+  <a href="https://open-frontier-lab.github.io/"><img src="https://img.shields.io/badge/Website-open--frontier--lab.github.io-1D4ED8?style=flat-square" alt="Website" /></a>
+</p>
+
+<p>
   <a href="./README.md">English</a> | <a href="./README_zh.md">简体中文</a>
 </p>
 

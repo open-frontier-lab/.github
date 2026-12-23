@@ -9,6 +9,10 @@
 *一个面向未来的开源前沿 AI 实验室与学术研究组织，致力于下一代基础模型、实时交互与自主智能系统的探索。*
 
 <p>
+  <a href="https://open-frontier-lab.github.io/"><img src="https://img.shields.io/badge/%E5%AE%98%E7%BD%91-open--frontier--lab.github.io-1D4ED8?style=flat-square" alt="官网" /></a>
+</p>
+
+<p>
   <a href="./README.md">English</a> | <a href="./README_zh.md">简体中文</a>
 </p>
 
